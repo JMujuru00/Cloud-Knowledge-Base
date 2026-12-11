@@ -4,6 +4,7 @@
 
 - AboutBooleans
 - AboutNumbers
+- AboutStrings
 
 ## Quick Notes
 
@@ -42,3 +43,24 @@ Example:
 - If a variable doesn't exist, PowerShell will replace it with nothing when it encounters it inside a string.
 - A colon (`:`) is commonly used with scope modifiers and variable providers.
 - Strings are a series of character values (`[char]`).
+
+- Strings can be concatenated using the `+` operator.
+ -$String1 = 'This string'
+ -$String2 = 'is cool.'
+ -$String1 + ' ' + $String2
+-You can do it without the space as well.
+
+- Substrings can be extracted using:
+  - `.Substring(startIndex)`
+  - `.Substring(startIndex, length)`
+
+- Here-Strings use:
+  - `@" "@`
+  - `@' '@`
+ -Empty spaces are taken into account
+ -All quotation marks are taken literally
+
+-Arrays and Strings
+- Arrays converted to strings are separated by spaces by default.
+- The separator can be changed using the `$OFS` variable.
+
