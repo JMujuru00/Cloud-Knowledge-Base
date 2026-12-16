@@ -64,3 +64,19 @@ Example:
 - Arrays converted to strings are separated by spaces by default.
 - The separator can be changed using the `$OFS` variable.
 
+# PowerShell Cmdlet Verbs
+
+## Get
+- Used to retrieve data or information.
+- `Get-Help` displays help information about a command.
+- Example: `Get-Help Get-Process`
+
+## New
+- Used to create new resources or objects.
+- Example: `New-Item` creates a new file or directory.
+
+## Add
+- Used to add data to an existing resource or container.
+- Generally adds data without overwriting existing data.
+- Some cmdlets, such as `Add-Content`, can create a file if it doesn't exist.
+- Example: `Add-Content -Path "Test.txt" -Value "Hello World"`
